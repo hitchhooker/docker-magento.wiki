@@ -14,8 +14,7 @@ This page includes frequently-asked questions about docker-magento.
 **What is admin panel URL?**
 
 > The admin URL is auto-generated at install time. You an get the admin URL by running:
-
-`bin/magento info:adminuri`
+> `bin/magento info:adminuri`
 
 <a name="#production" />
 
