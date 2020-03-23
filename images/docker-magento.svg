@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   inkscape:export-ydpi="96"
+   inkscape:export-xdpi="96"
+   inkscape:export-filename="/home/satoshi/Downloads/docker-magento-wiki/docker-magento.png"
+   inkscape:version="1.0beta2 (unknown)"
+   sodipodi:docname="docker-magento.svg"
+   id="svg2"
+   height="200"
+   width="640"
+   version="1.1">
+  <sodipodi:namedview
+     units="mm"
+     inkscape:pagecheckerboard="true"
+     inkscape:current-layer="svg2"
+     inkscape:window-maximized="1"
+     inkscape:window-y="0"
+     inkscape:window-x="0"
+     inkscape:cy="153.00926"
+     inkscape:cx="408.89254"
+     inkscape:zoom="1.3540984"
+     showgrid="false"
+     id="namedview238"
+     inkscape:window-height="956"
+     inkscape:window-width="1920"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0"
+     guidetolerance="10"
+     gridtolerance="10"
+     objecttolerance="10"
+     borderopacity="1"
+     inkscape:document-rotation="0"
+     bordercolor="#666666"
+     pagecolor="#ffffff" />
+  <metadata
+     id="metadata4">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs6">
+    <clipPath
+       id="clipPath8">
+      <path
+         inkscape:connector-curvature="0"
+         id="path10"
+         d="M 76,2 V 48 H 54 V 71 H 35.580737 c -0.07818,0.665694 -0.141485,1.332869 -0.205737,2 -1.151162,12.530963 1.036422,24.087546 6.0625,33.96875 L 43.125,110 c 1.011403,1.81678 2.191241,3.52297 3.4375,5.1875 1.244725,1.66248 1.685716,2.58262 2.46875,3.6875 C 62.319911,133.81083 82.129473,141 105,141 155.64836,141 198.63299,118.56201 217.65625,68.15625 231.15302,69.54122 244.09968,66.080358 250,54.5625 240.60137,49.138835 228.52163,50.877226 221.5625,54.375 L 240,2 168,48 H 145 V 2 Z" />
+    </clipPath>
+    <clipPath
+       id="clipPath8-3">
+      <path
+         inkscape:connector-curvature="0"
+         d="M 76,2 V 48 H 54 V 71 H 35.580737 c -0.07818,0.665694 -0.141485,1.332869 -0.205737,2 -1.151162,12.530963 1.036422,24.087546 6.0625,33.96875 L 43.125,110 c 1.011403,1.81678 2.191241,3.52297 3.4375,5.1875 1.244725,1.66248 1.685716,2.58262 2.46875,3.6875 C 62.319911,133.81083 82.129473,141 105,141 155.64836,141 198.63299,118.56201 217.65625,68.15625 231.15302,69.54122 244.09968,66.080358 250,54.5625 240.60137,49.138835 228.52163,50.877226 221.5625,54.375 L 240,2 168,48 H 145 V 2 Z"
+         id="path10-6" />
+    </clipPath>
+    <clipPath
+       id="clipPath405">
+      <path
+         inkscape:connector-curvature="0"
+         d="M 76,2 V 48 H 54 V 71 H 35.580737 c -0.07818,0.665694 -0.141485,1.332869 -0.205737,2 -1.151162,12.530963 1.036422,24.087546 6.0625,33.96875 L 43.125,110 c 1.011403,1.81678 2.191241,3.52297 3.4375,5.1875 1.244725,1.66248 1.685716,2.58262 2.46875,3.6875 C 62.319911,133.81083 82.129473,141 105,141 155.64836,141 198.63299,118.56201 217.65625,68.15625 231.15302,69.54122 244.09968,66.080358 250,54.5625 240.60137,49.138835 228.52163,50.877226 221.5625,54.375 L 240,2 168,48 H 145 V 2 Z"
+         id="path403" />
+    </clipPath>
+    <clipPath
+       id="clipPath409">
+      <path
+         inkscape:connector-curvature="0"
+         d="M 76,2 V 48 H 54 V 71 H 35.580737 c -0.07818,0.665694 -0.141485,1.332869 -0.205737,2 -1.151162,12.530963 1.036422,24.087546 6.0625,33.96875 L 43.125,110 c 1.011403,1.81678 2.191241,3.52297 3.4375,5.1875 1.244725,1.66248 1.685716,2.58262 2.46875,3.6875 C 62.319911,133.81083 82.129473,141 105,141 155.64836,141 198.63299,118.56201 217.65625,68.15625 231.15302,69.54122 244.09968,66.080358 250,54.5625 240.60137,49.138835 228.52163,50.877226 221.5625,54.375 L 240,2 168,48 H 145 V 2 Z"
+         id="path407" />
+    </clipPath>
+    <clipPath
+       id="clipPath413">
+      <path
+         inkscape:connector-curvature="0"
+         d="M 76,2 V 48 H 54 V 71 H 35.580737 c -0.07818,0.665694 -0.141485,1.332869 -0.205737,2 -1.151162,12.530963 1.036422,24.087546 6.0625,33.96875 L 43.125,110 c 1.011403,1.81678 2.191241,3.52297 3.4375,5.1875 1.244725,1.66248 1.685716,2.58262 2.46875,3.6875 C 62.319911,133.81083 82.129473,141 105,141 155.64836,141 198.63299,118.56201 217.65625,68.15625 231.15302,69.54122 244.09968,66.080358 250,54.5625 240.60137,49.138835 228.52163,50.877226 221.5625,54.375 L 240,2 168,48 H 145 V 2 Z"
+         id="path411" />
+    </clipPath>
+    <clipPath
+       id="clipPath8-3-7">
+      <path
+         id="path10-6-5"
+         d="M 76,2 V 48 H 54 V 71 H 35.580737 c -0.07818,0.665694 -0.141485,1.332869 -0.205737,2 -1.151162,12.530963 1.036422,24.087546 6.0625,33.96875 L 43.125,110 c 1.011403,1.81678 2.191241,3.52297 3.4375,5.1875 1.244725,1.66248 1.685716,2.58262 2.46875,3.6875 C 62.319911,133.81083 82.129473,141 105,141 155.64836,141 198.63299,118.56201 217.65625,68.15625 231.15302,69.54122 244.09968,66.080358 250,54.5625 240.60137,49.138835 228.52163,50.877226 221.5625,54.375 L 240,2 168,48 H 145 V 2 Z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath477">
+      <path
+         id="path475"
+         d="M 76,2 V 48 H 54 V 71 H 35.580737 c -0.07818,0.665694 -0.141485,1.332869 -0.205737,2 -1.151162,12.530963 1.036422,24.087546 6.0625,33.96875 L 43.125,110 c 1.011403,1.81678 2.191241,3.52297 3.4375,5.1875 1.244725,1.66248 1.685716,2.58262 2.46875,3.6875 C 62.319911,133.81083 82.129473,141 105,141 155.64836,141 198.63299,118.56201 217.65625,68.15625 231.15302,69.54122 244.09968,66.080358 250,54.5625 240.60137,49.138835 228.52163,50.877226 221.5625,54.375 L 240,2 168,48 H 145 V 2 Z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath481">
+      <path
+         id="path479"
+         d="M 76,2 V 48 H 54 V 71 H 35.580737 c -0.07818,0.665694 -0.141485,1.332869 -0.205737,2 -1.151162,12.530963 1.036422,24.087546 6.0625,33.96875 L 43.125,110 c 1.011403,1.81678 2.191241,3.52297 3.4375,5.1875 1.244725,1.66248 1.685716,2.58262 2.46875,3.6875 C 62.319911,133.81083 82.129473,141 105,141 155.64836,141 198.63299,118.56201 217.65625,68.15625 231.15302,69.54122 244.09968,66.080358 250,54.5625 240.60137,49.138835 228.52163,50.877226 221.5625,54.375 L 240,2 168,48 H 145 V 2 Z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+    <clipPath
+       id="clipPath485">
+      <path
+         id="path483"
+         d="M 76,2 V 48 H 54 V 71 H 35.580737 c -0.07818,0.665694 -0.141485,1.332869 -0.205737,2 -1.151162,12.530963 1.036422,24.087546 6.0625,33.96875 L 43.125,110 c 1.011403,1.81678 2.191241,3.52297 3.4375,5.1875 1.244725,1.66248 1.685716,2.58262 2.46875,3.6875 C 62.319911,133.81083 82.129473,141 105,141 155.64836,141 198.63299,118.56201 217.65625,68.15625 231.15302,69.54122 244.09968,66.080358 250,54.5625 240.60137,49.138835 228.52163,50.877226 221.5625,54.375 L 240,2 168,48 H 145 V 2 Z"
+         inkscape:connector-curvature="0" />
+    </clipPath>
+  </defs>
+  <path
+     sodipodi:nodetypes="cscccccccccccsccccc"
+     inkscape:connector-curvature="0"
+     style="fill:#394d54"
+     id="path14"
+     d="m 175.28459,117.90069 h 11.56177 c 5.33905,0 10.83073,-0.95117 15.887,-2.66444 2.48448,-0.84244 5.27317,-2.01479 7.72392,-3.4892 -3.22785,-4.21436 -4.87579,-9.53575 -5.36101,-14.78107 -0.65874,-7.13426 0.78032,-16.42042 5.60897,-22.00422 l 2.40362,-2.78012 2.8642,2.3024 c 7.21138,5.79374 13.27612,13.88934 14.3451,23.11819 8.68312,-2.55411 18.87759,-1.95 26.53135,2.46735 l 3.14002,1.81182 -1.65276,3.22571 c -6.47289,12.63337 -20.00501,16.54674 -33.23507,15.85426 -19.79715,49.30839 -62.89781,72.65259 -115.15715,72.65259 -26.998897,0 -51.769847,-10.09272 -65.875557,-34.04693 -0.82701,-1.48798 -1.53523,-3.0439 -2.28632,-4.57212 -4.76814,-10.54421 -6.3518,-22.09527 -5.27746,-33.63669 l 0.32241,-3.45707 h 19.55294" />
+  <path
+     style="fill:#17b5eb"
+     id="path38"
+     clip-path="url(#clipPath8-3-7)"
+     d="m 221.57014,54.379649 c 1.53332,-11.915247 -7.38383,-21.274779 -12.91407,-25.71836 -6.37269,7.367765 -7.36295,26.677556 2.63498,34.807431 -5.57952,4.956117 -17.33731,9.448435 -29.37574,9.448435 L 34,72.917155 C 32.829255,85.484184 34,146 34,146 h 217 l -0.98657,-91.424 c -9.39863,-5.423665 -21.48419,-3.694326 -28.44332,-0.196552"
+     inkscape:connector-curvature="0"
+     transform="translate(4.9309927,48.79395)" />
+  <path
+     style="fill-opacity:0.17"
+     id="path40"
+     clip-path="url(#clipPath8-3-7)"
+     d="m 34,89 v 57 H 251 V 89"
+     inkscape:connector-curvature="0"
+     transform="translate(4.9309927,48.79395)" />
+  <path
+     style="fill:#d4edf1"
+     id="path42"
+     clip-path="url(#clipPath8-3-7)"
+     d="M 111.23736,140.88997 C 97.697741,134.4648 90.265707,125.73081 86.130611,116.19562 L 45,118 l 21,28 45.23736,-5.11003"
+     inkscape:connector-curvature="0"
+     transform="translate(4.9309927,48.79395)" />
+  <path
+     style="fill-opacity:0.085"
+     id="path44"
+     clip-path="url(#clipPath8-3-7)"
+     d="m 222.5,53.9375 v 0.03125 c -20.86119,26.889144 -50.78312,50.37872 -82.90625,62.71875 -28.65478,11.00767 -53.638381,11.06039 -70.875,2.21875 -1.85607,-1.04832 -3.675701,-2.21152 -5.5,-3.3125 C 50.582097,106.76175 43.464274,92.152308 44.0625,72.90625 H 34 V 146 H 251 V 50 h -25 z"
+     inkscape:connector-curvature="0"
+     transform="translate(4.9309927,48.79395)" />
+  <path
+     style="fill:none;stroke:#394d54;stroke-width:3.4;stroke-linecap:round"
+     id="path46"
+     d="m 50.555993,165.82521 c 14.16515,0.77531 29.28245,0.91433 42.46875,-3.21875"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#d4edf1"
+     id="path48"
+     d="m 107.10123,155.75322 c 0,3.01898 -2.44753,5.46651 -5.46651,5.46651 -3.019517,0 -5.467577,-2.44753 -5.467577,-5.46651 0,-3.01897 2.44806,-5.46758 5.467577,-5.46758 3.01898,0 5.46651,2.44861 5.46651,5.46758 z"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#394d54"
+     id="path50"
+     d="m 103.05236,152.10174 c -0.47719,0.27582 -0.80013,0.79264 -0.80013,1.3839 0,0.88261 0.71551,1.59706 1.59812,1.59706 0.60465,0 1.13005,-0.3358 1.40158,-0.83174 0.19173,0.4622 0.29831,0.96991 0.29831,1.50226 0,2.16208 -1.75291,3.91498 -3.91552,3.91498 -2.162077,0 -3.916047,-1.7529 -3.916047,-3.91498 0,-2.16314 1.75397,-3.91658 3.916047,-3.91658 0.50022,0 0.9774,0.0943 1.41764,0.2651 z"
+     inkscape:connector-curvature="0" />
+  <path
+     style="fill:#394d54"
+     id="path52"
+     d="M 4.9309927,138.9563 H 259.25842 c -5.53774,-1.40479 -17.521,-3.30229 -15.54477,-10.55973 -10.06915,11.65175 -34.35274,8.17432 -40.4812,2.42878 -6.82471,9.89831 -46.55451,6.13597 -49.32553,-1.57509 -8.55565,10.04077 -35.06718,10.04077 -43.62336,0 -2.77209,7.71106 -42.501357,11.4734 -49.326597,1.57509 -6.12847,5.74554 -30.40991,9.22297 -40.48013,-2.42878 1.97623,7.25744 -10.00703,9.15494 -15.5458403,10.55973"
+     inkscape:connector-curvature="0" />
+  <path
+     inkscape:connector-curvature="0"
+     d="m 97.581303,111.87543 60.982547,-0.0721 30.37908,-52.77018 -8.71728,-15.07596 -30.29466,52.83676 -43.57293,0.049 L 84.519803,59.1376 114.89372,6.3764104 l -17.401847,0.01 -30.40628,52.8174096 z m 26.161367,-30.15774 17.39483,-0.0286 30.36307,-52.79438 -13.06766,-22.5867196 -26.11921,0.0274 -30.38558,52.7814296 8.72378,15.06472 30.38038,-52.77243 8.7126,-0.0355 4.39761,7.53795 z"
+     style="fill:#f26322;stroke-width:0.133066"
+     id="polygon242" />
+  <text
+     id="text793"
+     y="111.29703"
+     x="267.98553"
+     style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:40px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#394d54;fill-opacity:1;stroke:none;"
+     xml:space="preserve"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:40px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#394d54;fill-opacity:1;"
+       y="111.29703"
+       x="267.98553"
+       id="tspan791"
+       sodipodi:role="line">docker-magento</tspan></text>
+  <text
+     id="text797"
+     y="135.6675"
+     x="287.27603"
+     style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none"
+     xml:space="preserve"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+       y="135.6675"
+       x="287.27603"
+       id="tspan795"
+       sodipodi:role="line">Mark Shust's docker configuration for Magento</tspan><tspan
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+       id="tspan799"
+       y="185.6675"
+       x="287.27603"
+       sodipodi:role="line" /><tspan
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal"
+       id="tspan801"
+       y="235.6675"
+       x="287.27603"
+       sodipodi:role="line" /></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;fill:#666666;fill-opacity:1;stroke:none;"
+     x="287.27603"
+     y="135.6675"
+     id="text889"><tspan
+       sodipodi:role="line"
+       id="tspan883"
+       x="287.27603"
+       y="135.6675"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#666666;">Mark Shust's docker configuration for Magento</tspan><tspan
+       sodipodi:role="line"
+       x="287.27603"
+       y="185.6675"
+       id="tspan885"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#666666;" /><tspan
+       sodipodi:role="line"
+       x="287.27603"
+       y="235.6675"
+       id="tspan887"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#666666;" /></text>
+  <text
+     id="text897"
+     y="135.6675"
+     x="287.27603"
+     style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;fill:#666666;fill-opacity:1;stroke:none;"
+     xml:space="preserve"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#666666;"
+       y="135.6675"
+       x="287.27603"
+       id="tspan891"
+       sodipodi:role="line">Mark Shust's docker configuration for Magento</tspan><tspan
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#666666;"
+       id="tspan893"
+       y="185.6675"
+       x="287.27603"
+       sodipodi:role="line" /><tspan
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#666666;"
+       id="tspan895"
+       y="235.6675"
+       x="287.27603"
+       sodipodi:role="line" /></text>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;fill:#666666;fill-opacity:1;stroke:none;"
+     x="287.27603"
+     y="135.6675"
+     id="text905"><tspan
+       sodipodi:role="line"
+       id="tspan899"
+       x="287.27603"
+       y="135.6675"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#666666;">Mark Shust's docker configuration for Magento</tspan><tspan
+       sodipodi:role="line"
+       x="287.27603"
+       y="185.6675"
+       id="tspan901"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#666666;" /><tspan
+       sodipodi:role="line"
+       x="287.27603"
+       y="235.6675"
+       id="tspan903"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#666666;" /></text>
+  <text
+     id="text913"
+     y="135.6675"
+     x="287.27603"
+     style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;fill:#394d54;fill-opacity:1;stroke:none;"
+     xml:space="preserve"><tspan
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#394d54;fill-opacity:1;"
+       y="135.6675"
+       x="287.27603"
+       id="tspan907"
+       sodipodi:role="line">Mark Shust's docker configuration for Magento</tspan><tspan
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#394d54;fill-opacity:1;"
+       id="tspan909"
+       y="185.6675"
+       x="287.27603"
+       sodipodi:role="line" /><tspan
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Khmer OS';-inkscape-font-specification:'Khmer OS Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#394d54;fill-opacity:1;"
+       id="tspan911"
+       y="235.6675"
+       x="287.27603"
+       sodipodi:role="line" /></text>
+</svg>
